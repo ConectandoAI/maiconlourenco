@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Jorge Maicon Lourenço | Filmes feitos com IA</title>
+<meta name="description" content="Eu faço filmes com inteligência artificial e mostro como. Veja o que acontece quando a IA entende errado, e quando entende certo.">
+<meta name="theme-color" content="#0c1f28">
+<link rel="canonical" href="https://maiconlourenco.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://maiconlourenco.com/">
+<meta property="og:title" content="Pedi um navio com velas enormes. A IA entregou.">
+<meta property="og:description" content="Jorge Maicon Lourenço: filmes feitos com IA, e como eu faço.">
+<meta property="og:image" content="https://maiconlourenco.com/capa.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="preload" href="fonte.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="pular" href="#filmes">Ir para os filmes</a>
+
+<header class="topo">
+  <a class="nome" href="#inicio">Jorge Maicon Lourenço</a>
+  <a class="insta" href="https://www.instagram.com/maiconlourencoia" target="_blank" rel="noopener">Instagram</a>
+</header>
+
+<main>
+<section class="abre" id="inicio">
+  <canvas class="ambiente" id="ambiente" width="48" height="27" aria-hidden="true"></canvas>
+  <div class="telao">
+    <video id="cera" src="v/cera.mp4" poster="v/cera.jpg" autoplay muted loop playsinline aria-label="Navio pirata em mar escuro com três velas de cera acesas no lugar dos mastros"></video>
+    <video id="pano" poster="v/pano.jpg" muted loop playsinline preload="none" aria-label="Navio pirata com velas de pano cheias de vento"></video>
+  </div>
+  <div class="fala">
+    <h1>Eu faço isso com IA. E mostro como.</h1>
+    <div class="pedido">
+      <p class="quem">O que eu pedi</p>
+      <p class="texto" aria-live="polite">Um navio pirata com velas enormes<span id="mais"></span>.</p>
+      <button id="troca" type="button">Acrescentar “de pano”</button>
+    </div>
+    <p class="moral" id="moral">Ela fez o que eu escrevi. Não o que eu pensei.</p>
+  </div>
+</section>
+
+<section class="obra" id="obra" aria-label="Uma casa sendo construída em 3D conforme você rola a página">
+  <div class="palco">
+    <canvas class="ambiente" id="ambCasa" width="48" height="27" aria-hidden="true"></canvas>
+    <canvas id="casa" width="720" height="1280" role="img" aria-label="Casa em miniatura sendo construída do risco no papel até a noite, com as luzes acesas"></canvas>
+    <div class="etapas">
+      <p data-de="0" data-ate=".17">Começa com um risco no papel.</p>
+      <p data-de="0.17" data-ate=".44">Role a tela. Quem constrói é você.</p>
+      <p data-de=".44" data-ate=".68">Ninguém filmou nada. Cada tijolo saiu de código.</p>
+      <p data-de=".68" data-ate="1.1">E aí alguém chega em casa.</p>
+    </div>
+  </div>
+</section>
+
+<section class="filmes" id="filmes">
+  <h2>Toda cena começa com uma pergunta boba.</h2>
+  <div class="fita" id="fita" tabindex="0" role="region" aria-label="Cenas feitas com IA, role para o lado">
+    <figure><video data-src="v/bolo.mp4" poster="v/bolo.jpg" muted loop playsinline preload="none"></video><figcaption>E se a confeitaria funcionasse dentro do bolo?</figcaption></figure>
+    <figure><a href="https://www.instagram.com/reel/DhWE7qHzVVP/" target="_blank" rel="noopener"><video data-src="v/banco.mp4" poster="v/banco.jpg" muted loop playsinline preload="none"></video><figcaption>E se roubassem o banco errado?<span>Assistir no Instagram</span></figcaption></a></figure>
+    <figure><video data-src="v/oficina.mp4" poster="v/oficina.jpg" muted loop playsinline preload="none"></video><figcaption>E se o carro se desmontasse com uma palma?</figcaption></figure>
+    <figure><video data-src="v/cachorro.mp4" poster="v/cachorro.jpg" muted loop playsinline preload="none"></video><figcaption>E se o cachorro marcasse o próximo banho?</figcaption></figure>
+    <figure><video data-src="v/terreno.mp4" poster="v/terreno.jpg" muted loop playsinline preload="none"></video><figcaption>E se a planta da casa saísse do papel?</figcaption></figure>
+    <figure><a href="https://www.instagram.com/reel/DhV5mpAv5gB/" target="_blank" rel="noopener"><video data-src="v/cera.mp4" poster="v/cera.jpg" muted loop playsinline preload="none"></video><figcaption>E se a vela do navio fosse de cera?<span>Assistir no Instagram</span></figcaption></a></figure>
+  </div>
+</section>
+
+<section class="eu">
+  <img src="jorge.jpg" width="1024" height="1024" loading="lazy" alt="Jorge Maicon Lourenço sentado, de terno, olhando para a câmera">
+  <div>
+    <h2>Eu sou o Jorge.</h2>
+    <p>Passei 20 anos na política. Hoje eu faço filmes, sistemas e assistentes com inteligência artificial.</p>
+    <p>Não sou programador. Aprendi pedindo, errando e pedindo de novo. É isso que eu mostro.</p>
+  </div>
+</section>
+
+<section class="vem">
+  <h2>Estou preparando uma coisa nova. Quem me segue vai ver primeiro.</h2>
+  <nav aria-label="Redes sociais">
+    <a href="https://www.instagram.com/maiconlourencoia" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.youtube.com/@maiconlourencoia" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://www.tiktok.com/@maiconlourencoia" target="_blank" rel="noopener">TikTok</a>
+  </nav>
+  <p class="arroba">Em todas eu sou @maiconlourencoia</p>
+</section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
